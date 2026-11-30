@@ -1,0 +1,403 @@
+/* 1. VARIABLES ET STYLE GENERAL */
+
+:root {
+    --bleu: #082b59;
+    --bleu-clair: #145da0;
+    --jaune: #f2c230;
+    --rouge: #d62828;
+    --blanc: #ffffff;
+    --fond: #f5f7fa;
+    --texte: #263445;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* 2. BARRE DE NAVIGATION */
+
+.navbar {
+    background-color: var(--bleu);
+    padding: 8px 0;
+}
+
+.navbar-brand {
+    color: var(--blanc) !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar-brand img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.nav-link {
+    color: var(--blanc) !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--jaune) !important;
+}
+
+
+/* 3. SECTION D'ACCUEIL (HERO) */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--bleu),
+        var(--bleu-clair)
+    );
+    color: var(--blanc);
+    padding: 100px 20px;
+    text-align: center;
+    border-radius: 0 0 25px 25px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+
+/* 4. BOUTONS */
+
+.btn-principal {
+    display: inline-block;
+    background-color: var(--jaune);
+    color: var(--bleu);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-principal:hover {
+    background-color: #e0b300;
+    color: var(--bleu);
+    transform: translateY(-2px);
+}
+
+
+/* 5. SECTIONS */
+
+.section {
+    padding: 70px 20px;
+}
+
+.section h2 {
+    color: var(--bleu);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section h3 {
+    color: var(--bleu-clair);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+
+/* 6. CARTES DE SERVICES */
+
+.service-card {
+    background-color: var(--blanc);
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 3px 15px #00000010;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px #00000018;
+}
+
+.service-card h3 {
+    color: var(--bleu);
+}
+
+.service-card p {
+    margin-bottom: 15px;
+}
+
+
+/* 7. FORMULAIRES ET CHAMPS */
+
+.form-control {
+    border-radius: 7px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: var(--bleu-clair);
+    box-shadow: 0 0 0 0.2rem #145da025;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--bleu);
+}
+
+
+/* 8. ACCORDEON */
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--bleu);
+    color: var(--blanc);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem #145da025;
+}
+
+
+/* 9. PIED DE PAGE */
+
+footer {
+    background-color: var(--bleu);
+    color: var(--blanc);
+    padding: 30px 15px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: var(--jaune);
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
+   10. ADAPTATION AUX TELEPHONES
+================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 45px 15px;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+}
+.section-kinshasa {
+    background: #f5f7fb;
+    color: #092b4c;
+}
+
+.section-kinshasa h2 {
+    font-size: 2.4rem;
+    font-weight: 800;
+}
+
+.section-kinshasa p {
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.image-kinshasa {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+        rgba(3, 25, 52, 0.88),
+        rgba(3, 25, 52, 0.35)),
+        url("images/fleuve-congo.jpeg") center/cover no-repeat;
+    color: white;
+    padding: 90px 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-label {
+    color: #f5c400;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 800;
+    line-height: 1.12;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #f5c400;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e5edf7;
+}
+/* SECTION SERVICES - DESIGN PROFESSIONNEL */
+
+.section {
+    padding: 85px 0;
+    background: #f5f7fb;
+}
+
+.section h2 {
+    color: #073b73;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.section .container > p {
+    color: #66758a;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.service-card {
+    height: 100%;
+    padding: 35px 28px;
+    background: #ffffff;
+    border: 1px solid #e7edf4;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(7, 59, 115, 0.06);
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(7, 59, 115, 0.13);
+    border-color: #e5b832;
+}
+
+.service-card h3 {
+    color: #073b73;
+    font-size: 21px;
+    font-weight: 750;
+    margin-bottom: 18px;
+}
+
+.service-card p {
+    color: #687789;
+    line-height: 1.8;
+}
+
+.service-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #12609c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.service-card a:hover {
+    color: #d5a500;
+}
+.footer-principal {
+    background: linear-gradient(120deg, #04172f, #073b73);
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-principal h3 {
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.footer-principal h3 span {
+    color: #f5c400;
+}
+
+.footer-principal h5 {
+    color: #f5c400;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.footer-principal p {
+    color: #c5d1df;
+    line-height: 1.8;
+}
+
+.footer-principal a {
+    display: block;
+    color: #d5dfeb;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-principal a:hover {
+    color: #f5c400;
+}
+
+.footer-principal hr {
+    border-color: #ffffff55;
+    margin-top: 35px;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 0;
+}
